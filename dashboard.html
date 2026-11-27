@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumni Connect | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2 class="logo">ALUMNI CONNECT</h2>
+        <p class="sidebar-subtitle">Alumni Portal</p>
+
+        
+        <ul class="nav-links">
+
+            <li class="active">
+                <a href="dashboard.html">
+                    <i class="bi bi-grid"></i> Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="profile.html">
+                    <i class="bi bi-person-circle"></i> My Profile
+                </a>
+            </li>
+
+            <li>
+                <a href="events.html">
+                    <i class="bi bi-calendar-event"></i> Events & Reunions
+                </a>
+            </li>
+
+            <li>
+                <a href="jobs.html">
+                    <i class="bi bi-briefcase"></i> Job Opportunities
+                </a>
+            </li>
+
+            <li>
+                <a href="contributions.html">
+                    <i class="bi bi-heart"></i> Contributions
+                </a>
+            </li>
+
+        </ul>
+
+        <div class="logout">
+            <a href="index.html">
+                <i class="bi bi-box-arrow-left"></i> Logout
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <div class="topbar">
+            <div>
+                <h2>Dashboard</h2>
+                <p>Welcome to your alumni community!</p>
+            </div>
+
+            <div class="user-info">
+                <div class="avatar">A</div>
+                <span>Alumni User</span>
+            </div>
+        </div>
+
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-box">
+            <h1>Welcome Back, Alumni! </h1>
+            <p>
+                Stay connected with your college,
+                explore opportunities and reconnect
+                with your alumni community.
+            </p>
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <h3>🎓</h3>
+                <h2>2,500+</h2>
+                <p>Registered Alumni</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>📅</h3>
+                <h2>12</h2>
+                <p>Upcoming Events</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>💼</h3>
+                <h2>45</h2>
+                <p>Job Opportunities</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>❤️</h3>
+                <h2>₹5.2L</h2>
+                <p>Total Contributions</p>
+            </div>
+
+        </section>
+
+
+        <!-- LOWER SECTION -->
+        <section class="dashboard-sections">
+
+            <!-- UPCOMING EVENTS -->
+            <div class="content-card">
+                <div class="section-heading">
+                    <h2>Upcoming Events</h2>
+                    <a href="events.html">View All</a>
+                </div>
+
+                <div class="event-item">
+                    <div class="date-box">
+                        <h3>15</h3>
+                        <span>DEC</span>
+                    </div>
+
+                    <div>
+                        <h3>Alumni Reunion 2026</h3>
+                        <p>College Auditorium</p>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <div class="date-box">
+                        <h3>22</h3>
+                        <span>DEC</span>
+                    </div>
+
+                    <div>
+                        <h3>Career Networking Meet</h3>
+                        <p>Seminar Hall</p>
+                    </div>
+                </div>
+
+                <button class="secondary-btn"
+                    onclick="location.href='events.html'">
+                    Explore Events
+                </button>
+            </div>
+
+
+            <!-- JOB OPPORTUNITIES -->
+            <div class="content-card">
+                <div class="section-heading">
+                    <h2>Recent Job Opportunities</h2>
+                    <a href="jobs.html">View All</a>
+                </div>
+
+                <div class="job-item">
+                    <h3>Software Developer</h3>
+                    <p>Google | Bengaluru</p>
+                    <span class="job-tag">Full Time</span>
+                </div>
+
+                <div class="job-item">
+                    <h3>Web Development Intern</h3>
+                    <p>Infosys | Mysuru</p>
+                    <span class="job-tag">Internship</span>
+                </div>
+
+                <button class="secondary-btn"
+                    onclick="location.href='jobs.html'">
+                    Explore Jobs
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- CONTRIBUTION SECTION -->
+        <section class="contribution-banner">
+            <div>
+                <h2>Give Back to Your Institution ❤️</h2>
+                <p>
+                    Your contributions help support
+                    students and improve educational facilities.
+                </p>
+            </div>
+
+            <button onclick="location.href='contributions.html'">
+                Make a Contribution
+            </button>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

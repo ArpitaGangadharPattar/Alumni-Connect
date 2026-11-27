@@ -1,0 +1,50 @@
+!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumni Connect | Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+    <div class="login-container">
+
+        <div class="login-left">
+            <h1>ALUMNI CONNECT</h1>
+            <h2>Stay Connected.<br>Grow Together.</h2>
+            <p>
+                A platform that brings alumni together,
+                creates opportunities and strengthens
+                lifelong connections.
+            </p>
+        </div>
+
+        <div class="login-right">
+            <h2>Welcome Back!</h2>
+            <p>Login to your alumni account</p>
+
+            <form onsubmit="login(event)">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" placeholder="Enter password" required>
+
+                <button type="submit" class="primary-btn">
+                    Login
+                </button>
+            </form>
+
+            <p class="register-text">
+                New here?
+                <a href="#" onclick="showRegister(event)">Create an account</a>
+            </p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

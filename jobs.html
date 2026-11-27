@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Opportunities | Alumni Connect</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2 class="logo">ALUMNI CONNECT</h2>
+        <p class="sidebar-subtitle">Alumni Portal</p>
+
+        <ul class="nav-links">
+            <li>
+                <a href="dashboard.html">
+                    <i class="bi bi-grid"></i> Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="profile.html">
+                    <i class="bi bi-person-circle"></i> My Profile
+                </a>
+            </li>
+
+            <li>
+                <a href="events.html">
+                    <i class="bi bi-calendar-event"></i> Events & Reunions
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="jobs.html">
+                    <i class="bi bi-briefcase"></i> Job Opportunities
+                </a>
+            </li>
+
+            <li>
+                <a href="contributions.html">
+                    <i class="bi bi-heart"></i> Contributions
+                </a>
+            </li>
+        </ul>
+
+        <div class="logout">
+            <a href="index.html">
+                <i class="bi bi-box-arrow-left"></i> Logout
+            </a>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <div class="topbar">
+            <h2>Job Opportunities</h2>
+
+           
+        </div>
+
+        <!-- Heading -->
+        <section class="page-heading">
+            <h1>Explore Career Opportunities</h1>
+            <p>Discover job openings, connect with employers, and grow your career through the alumni network.</p>
+        </section>
+
+        <!-- Search Section -->
+        <section class="job-search">
+
+            <div class="search-box">
+                <i class="bi bi-search"></i>
+                <input type="text" id="jobSearch"
+                placeholder="Search by job title or company..."
+                oninput="filterJobs()">
+            </div>
+
+            <select id="jobType" onchange="filterJobs()">
+                <option value="all">All Job Types</option>
+                <option value="Full Time">Full Time</option>
+                <option value="Internship">Internship</option>
+                <option value="Part Time">Part Time</option>
+            </select>
+
+        </section>
+
+        <!-- Job Statistics -->
+        <section class="job-stats">
+
+            <div class="job-stat-card">
+                <i class="bi bi-briefcase"></i>
+                <div>
+                    <h3>120+</h3>
+                    <p>Available Jobs</p>
+                </div>
+            </div>
+
+            <div class="job-stat-card">
+                <i class="bi bi-building"></i>
+                <div>
+                    <h3>45+</h3>
+                    <p>Companies</p>
+                </div>
+            </div>
+
+            <div class="job-stat-card">
+                <i class="bi bi-people"></i>
+                <div>
+                    <h3>30+</h3>
+                    <p>Alumni Referrals</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Job Listings -->
+        <section class="jobs-section">
+
+            <h2>Latest Job Openings</h2>
+
+            <div class="jobs-list" id="jobsList">
+
+                <!-- Job 1 -->
+                <div class="job-card" data-type="Full Time">
+
+                    <div class="company-logo">
+                        <i class="bi bi-code-slash"></i>
+                    </div>
+
+                    <div class="job-details">
+                        <h3>Software Developer</h3>
+                        <p class="company-name">Infosys</p>
+
+                        <div class="job-info">
+                            <span><i class="bi bi-geo-alt"></i> Bengaluru</span>
+                            <span><i class="bi bi-clock"></i> Full Time</span>
+                            <span><i class="bi bi-currency-rupee"></i> 5-8 LPA</span>
+                        </div>
+
+                        <p class="job-description">
+                            Looking for skilled developers with knowledge of programming,
+                            problem-solving and software development.
+                        </p>
+
+                        <span class="job-tag">Technology</span>
+                    </div>
+
+                    <button class="apply-btn"
+                    onclick="applyJob('Software Developer at Infosys')">
+                        Apply Now
+                    </button>
+
+                </div>
+
+                <!-- Job 2 -->
+                <div class="job-card" data-type="Internship">
+
+                    <div class="company-logo">
+                        <i class="bi bi-laptop"></i>
+                    </div>
+
+                    <div class="job-details">
+                        <h3>Web Development Intern</h3>
+                        <p class="company-name">Wipro</p>
+
+                        <div class="job-info">
+                            <span><i class="bi bi-geo-alt"></i> Bengaluru</span>
+                            <span><i class="bi bi-clock"></i> Internship</span>
+                            <span><i class="bi bi-currency-rupee"></i> 15,000/month</span>
+                        </div>
+
+                        <p class="job-description">
+                            Opportunity for students and fresh graduates interested
+                            in frontend and backend web development.
+                        </p>
+
+                        <span class="job-tag">Web Development</span>
+                    </div>
+
+                    <button class="apply-btn"
+                    onclick="applyJob('Web Development Intern at Wipro')">
+                        Apply Now
+                    </button>
+
+                </div>
+
+                <!-- Job 3 -->
+                <div class="job-card" data-type="Full Time">
+
+                    <div class="company-logo">
+                        <i class="bi bi-graph-up"></i>
+                    </div>
+
+                    <div class="job-details">
+                        <h3>Data Analyst</h3>
+                        <p class="company-name">Accenture</p>
+
+                        <div class="job-info">
+                            <span><i class="bi bi-geo-alt"></i> Hyderabad</span>
+                            <span><i class="bi bi-clock"></i> Full Time</span>
+                            <span><i class="bi bi-currency-rupee"></i> 6-9 LPA</span>
+                        </div>
+
+                        <p class="job-description">
+                            Analyze datasets, prepare reports and generate
+                            meaningful insights using data analytics tools.
+                        </p>
+
+                        <span class="job-tag">Data Analytics</span>
+                    </div>
+
+                    <button class="apply-btn"
+                    onclick="applyJob('Data Analyst at Accenture')">
+                        Apply Now
+                    </button>
+
+                </div>
+
+                <!-- Job 4 -->
+                <div class="job-card" data-type="Part Time">
+
+                    <div class="company-logo">
+                        <i class="bi bi-palette"></i>
+                    </div>
+
+                    <div class="job-details">
+                        <h3>UI/UX Design Assistant</h3>
+                        <p class="company-name">Creative Solutions</p>
+
+                        <div class="job-info">
+                            <span><i class="bi bi-geo-alt"></i> Remote</span>
+                            <span><i class="bi bi-clock"></i> Part Time</span>
+                            <span><i class="bi bi-currency-rupee"></i> 12,000/month</span>
+                        </div>
+
+                        <p class="job-description">
+                            Assist the design team in creating user-friendly
+                            interfaces and improving user experiences.
+                        </p>
+
+                        <span class="job-tag">Design</span>
+                    </div>
+
+                    <button class="apply-btn"
+                    onclick="applyJob('UI/UX Design Assistant')">
+                        Apply Now
+                    </button>
+
+                </div>
+
+            </div>
+
+            <p id="noJobs" class="no-jobs" style="display:none;">
+                No matching jobs found.
+            </p>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

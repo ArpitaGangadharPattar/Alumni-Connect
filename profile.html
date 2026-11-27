@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumni Connect | My Profile</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2 class="logo">ALUMNI CONNECT</h2>
+        <p class="sidebar-subtitle">Alumni Portal</p>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="dashboard.html">
+                    <i class="bi bi-grid"></i> Dashboard
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="profile.html">
+                    <i class="bi bi-person-circle"></i> My Profile
+                </a>
+            </li>
+
+            <li>
+                <a href="events.html">
+                    <i class="bi bi-calendar-event"></i> Events & Reunions
+                </a>
+            </li>
+
+            <li>
+                <a href="jobs.html">
+                    <i class="bi bi-briefcase"></i> Job Opportunities
+                </a>
+            </li>
+
+            <li>
+                <a href="contributions.html">
+                    <i class="bi bi-heart"></i> Contributions
+                </a>
+            </li>
+
+        </ul>
+
+        <div class="logout">
+            <a href="index.html">
+                <i class="bi bi-box-arrow-left"></i> Logout
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+
+            <div>
+                <h2>My Profile</h2>
+                <p>View and manage your alumni information</p>
+            </div>
+
+            <div class="user-info">
+                <div class="avatar">A</div>
+                <span>Alumni User</span>
+            </div>
+
+        </div>
+
+
+        <!-- PROFILE HEADER -->
+        <section class="profile-header">
+
+            <div class="profile-avatar">
+                <i class="bi bi-person-fill"></i>
+            </div>
+
+            <div class="profile-heading">
+
+                <h1>Arpita</h1>
+
+                <p>Computer Science and Engineering</p>
+
+                <span class="profile-status">
+                    <i class="bi bi-patch-check-fill"></i>
+                    Verified Alumni
+                </span>
+
+            </div>
+
+            <button class="edit-btn" onclick="toggleEdit()">
+                <i class="bi bi-pencil-square"></i>
+                Edit Profile
+            </button>
+
+        </section>
+
+
+        <!-- PERSONAL INFORMATION -->
+        <section class="profile-card">
+
+            <div class="profile-section-title">
+                <h2>
+                    <i class="bi bi-person-vcard"></i>
+                    Personal Information
+                </h2>
+            </div>
+
+            <div class="profile-grid">
+
+                <div class="profile-field">
+                    <label>Full Name</label>
+                    <input type="text" value="Abhishek Kumar" disabled>
+                </div>
+
+                <div class="profile-field">
+                    <label>Alumni ID</label>
+                    <input type="text" value="ALM2024001" disabled>
+                </div>
+
+                <div class="profile-field">
+                    <label>Email Address</label>
+                    <input type="email" value="abhishek@gmail.com" disabled>
+                </div>
+
+                <div class="profile-field">
+                    <label>Mobile Number</label>
+                    <input type="text" value="+91 9876543210" disabled>
+                </div>
+
+                <div class="profile-field">
+                    <label>Gender</label>
+                    <input type="text" value="Male" disabled>
+                </div>
+
+                <div class="profile-field">
+                    <label>Location</label>
+                    <input type="text" value="Bengaluru, India" disabled>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATIONAL INFORMATION -->
+        <section class="profile-card">
+
+            <div class="profile-section-title">
+                <h2>
+                    <i class="bi bi-mortarboard"></i>
+                    Educational Information
+                </h2>
+            </div>
+
+            <div class="profile-grid">
+
+                <div class="profile-field">
+                    <label>Institution</label>
+                    <input type="text" value="ABC Engineering College" disabled>
+                </div>
+
+                <div class="profile-field">
+                    <label>Department</label>
+                    <input type="text" value="Computer Science" disabled>
+                </div>
+
+                <div class="profile-field">
+                    <label>Graduation Year</label>
+                    <input type="text" value="2024" disabled>
+                </div>
+
+                <div class="profile-field">
+                    <label>Degree</label>
+                    <input type="text" value="B.E." disabled>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROFESSIONAL INFORMATION -->
+        <section class="profile-card">
+
+            <div class="profile-section-title">
+                <h2>
+                    <i class="bi bi-building"></i>
+                    Professional Information
+                </h2>
+            </div>
+
+            <div class="profile-grid">
+
+                <div class="profile-field">
+                    <label>Current Organization</label>
+                    <input type="text" value="Infosys" disabled>
+                </div>
+
+                <div class="profile-field">
+                    <label>Designation</label>
+                    <input type="text" value="Software Developer" disabled>
+                </div>
+
+                <div class="profile-field">
+                    <label>Experience</label>
+                    <input type="text" value="2 Years" disabled>
+                </div>
+
+                <div class="profile-field">
+                    <label>LinkedIn Profile</label>
+                    <input type="text" value="linkedin.com/in/abhishek" disabled>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS AND ACHIEVEMENTS -->
+        <section class="profile-card">
+
+            <div class="profile-section-title">
+                <h2>
+                    <i class="bi bi-award"></i>
+                    Skills & Achievements
+                </h2>
+            </div>
+
+            <div class="skills-container">
+                <span>Java</span>
+                <span>Python</span>
+                <span>Web Development</span>
+                <span>Database Management</span>
+                <span>Machine Learning</span>
+            </div>
+
+            <div class="profile-field achievement-field">
+                <label>Achievements</label>
+                <textarea disabled>Participated in various technical competitions and completed professional certifications in software development.</textarea>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

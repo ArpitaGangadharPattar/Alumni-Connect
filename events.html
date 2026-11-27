@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Reunions | Alumni Connect</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2 class="logo">ALUMNI CONNECT</h2>
+        <p class="sidebar-subtitle">Alumni Portal</p>
+
+        <ul class="nav-links">
+            <li>
+                <a href="dashboard.html">
+                    <i class="bi bi-grid"></i> Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="profile.html">
+                    <i class="bi bi-person-circle"></i> My Profile
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="events.html">
+                    <i class="bi bi-calendar-event"></i> Events & Reunions
+                </a>
+            </li>
+
+            <li>
+                <a href="jobs.html">
+                    <i class="bi bi-briefcase"></i> Job Opportunities
+                </a>
+            </li>
+
+            <li>
+                <a href="contributions.html">
+                    <i class="bi bi-heart"></i> Contributions
+                </a>
+            </li>
+        </ul>
+
+        <div class="logout">
+            <a href="index.html">
+                <i class="bi bi-box-arrow-left"></i> Logout
+            </a>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Page Introduction -->
+        <section class="page-heading">
+            <h1>Events & Reunions</h1>
+            <p>Reconnect with old friends and create new memories with your alumni community.</p>
+        </section>
+
+        <!-- Event Categories -->
+        <section class="event-categories">
+
+            <div class="category-card">
+                <i class="bi bi-people"></i>
+                <h3>Alumni Reunions</h3>
+                <p>Meet your classmates and revisit your college memories.</p>
+            </div>
+
+            <div class="category-card">
+                <i class="bi bi-mortarboard"></i>
+                <h3>Networking Events</h3>
+                <p>Connect with alumni and build professional relationships.</p>
+            </div>
+
+            <div class="category-card">
+                <i class="bi bi-calendar-check"></i>
+                <h3>College Events</h3>
+                <p>Participate in college celebrations and special occasions.</p>
+            </div>
+
+        </section>
+
+        <!-- Upcoming Events -->
+        <section class="events-section">
+
+            <h2>Upcoming Events</h2>
+
+            <div class="event-list">
+
+                <div class="event-card">
+
+                    <div class="event-date">
+                        <span>15</span>
+                        <small>DEC</small>
+                    </div>
+
+                    <div class="event-details">
+                        <span class="event-tag">Alumni Reunion</span>
+                        <h3>Annual Alumni Meet 2026</h3>
+                        <p><i class="bi bi-clock"></i> 10:00 AM - 4:00 PM</p>
+                        <p><i class="bi bi-geo-alt"></i> College Auditorium</p>
+                        <p>Reconnect with your classmates and faculty members.</p>
+                    </div>
+
+                    <button class="register-btn"
+                    onclick="registerEvent('Annual Alumni Meet 2026')">
+                        Register Now
+                    </button>
+
+                </div>
+
+                <div class="event-card">
+
+                    <div class="event-date">
+                        <span>20</span>
+                        <small>DEC</small>
+                    </div>
+
+                    <div class="event-details">
+                        <span class="event-tag">Networking</span>
+                        <h3>Alumni Career Networking</h3>
+                        <p><i class="bi bi-clock"></i> 2:00 PM - 5:00 PM</p>
+                        <p><i class="bi bi-geo-alt"></i> Seminar Hall</p>
+                        <p>Meet experienced professionals and explore career opportunities.</p>
+                    </div>
+
+                    <button class="register-btn"
+                    onclick="registerEvent('Alumni Career Networking')">
+                        Register Now
+                    </button>
+
+                </div>
+
+                <div class="event-card">
+
+                    <div class="event-date">
+                        <span>05</span>
+                        <small>JAN</small>
+                    </div>
+
+                    <div class="event-details">
+                        <span class="event-tag">College Event</span>
+                        <h3>Annual Cultural Celebration</h3>
+                        <p><i class="bi bi-clock"></i> 11:00 AM - 6:00 PM</p>
+                        <p><i class="bi bi-geo-alt"></i> College Campus</p>
+                        <p>Join alumni and students for a day of celebration.</p>
+                    </div>
+
+                    <button class="register-btn"
+                    onclick="registerEvent('Annual Cultural Celebration')">
+                        Register Now
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
